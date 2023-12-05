@@ -1,4 +1,3 @@
-# Example: Simple Map and ASP Output
 <img src="https://github.com/warfiaUni/RailwayScheduling/blob/cb4a64a8e57913c558f4f8876aead8f7d9189e39/media/simple-switch.png?raw=true" width="400" />
 
 ### Generated Instance:
