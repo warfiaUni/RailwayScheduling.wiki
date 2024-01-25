@@ -3,7 +3,7 @@
 <li>[[Installation]]</li>
 </ul>
 
-<h1>ASP</h1>
+<h2>ASP</h2>
 <ul>
 <li>[[Instance Format]]</li>
 </ul>
@@ -15,7 +15,7 @@
 <li>[[Primitive Prediction]]</li>
 <li>[[Vertex]]</li>
 </ul>
-<h1>Test- And Benchmarking</h1>
+<h3>Test- And Benchmarking</h3>
 <ul>
 <li>[[Test Environments]]</li>
 </ul>
