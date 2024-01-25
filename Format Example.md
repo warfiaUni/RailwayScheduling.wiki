@@ -1,6 +1,6 @@
 <img src="https://github.com/warfiaUni/RailwayScheduling/blob/cb4a64a8e57913c558f4f8876aead8f7d9189e39/media/simple-switch.png?raw=true" width="400" />
 
-### Generated Instance:
+## Generated Instance Description
 Description of the map for the encoding
 ```
 limit(5).
@@ -28,15 +28,9 @@ diff(2, 1, 0).  % South
 diff(3, 0, -1). % West
 ```
 
-### Minimized Output:
+## Minimal Output:
 
 ```
-%path
-trans(0,(1,0),(1,1),1,0) 
-trans(0,(1,1),(0,1),0,1)
-trans(0,(0,1),(0,2),1,2) 
-
-%translation for Flatland
 agent_action(0,2,0) % agent starts with east orientation, so forward
 agent_action(0,1,1) % left turn
 agent_action(0,2,2) % forward

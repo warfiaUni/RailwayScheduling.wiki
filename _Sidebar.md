@@ -6,6 +6,8 @@
 <h3>ASP</h3>
 <ul>
 <li>[[Instance Format]]</li>
+<li>[[Output Format]]</li>
+<li>[[Format Example]]</li>
 </ul>
 
 **Encodings**
