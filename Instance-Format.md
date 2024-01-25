@@ -6,11 +6,12 @@ The main structure of any Flatland environment is the grid of cells. Each cell d
 
 ```
 cell((Y,X),O,(D)).
-    (Y,X) - position of cell
-    O     - orientation of train [0..3]
-    (D)   - possible directions the train can move towards [0..3]
 ```
-
+| attribute | description       |
+| --------- | ----------------  |
+|   `(Y,X)`   | position of cell |
+|   `O`       | orientation of train [0..3] |
+|   `(D)`     | possible directions the train can move towards [0..3] |
 <details>
 <summary>Examples</summary>
 
@@ -34,15 +35,16 @@ Cells can also have multiple possible directions, here east and south, the agent
 Schedules define the start and end configurations of agents.
 
 ```
-schedule(agentID,(start),(target),starting-orientation),earliest-departure.
-    agentID              - unique identifier of the agent
-    start                - (Y,X) initial position of agent
-    target               - (Y,X) target of agent
-    starting-orientation - orientation of the agent before departure
-    earliest-departure   - timestep at which agent departs
+schedule(ID,(start),(target),orientation,earliest-departure).
 
 ```
-
+| attribute | description       |
+| --------- | ----------------  |
+|    `ID`              | unique identifier of the agent
+|    `start`                | (Y,X) initial position of agent
+|    `target`               | (Y,X) target of agent
+|    `orientation` | orientation of the agent before departure
+|    `earliest-departure`   | timestep at which agent departs
 <details>
 <summary>Examples</summary>
 
