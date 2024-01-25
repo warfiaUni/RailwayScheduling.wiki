@@ -4,9 +4,12 @@
 </ul>
 
 <h1>ASP</h1>
-[[Basic Instance]]<br>
+<ul>
+<li>[[Instance Format]]</li>
+</ul>
 
 **Encodings**
+
 <ul>
 <li>[[Primitive]]</li>
 <li>[[Primitive Prediction]]</li>
